@@ -1,0 +1,27 @@
+﻿<Window x:Class="MySetWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MySetWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid RenderTransformOrigin="0.5,0.5">
+        <Grid.RenderTransform>
+            <TransformGroup>
+                <ScaleTransform/>
+                <SkewTransform/>
+                <RotateTransform Angle="-4.889"/>
+                <TranslateTransform/>
+            </TransformGroup>
+        </Grid.RenderTransform>
+        <ComboBox Name="leftSet" HorizontalAlignment="Left" Height="36" Margin="106,58,0,0" VerticalAlignment="Top" Width="134" SelectionChanged="LeftSet_SelectionChanged"/>
+        <ComboBox Name="operation" HorizontalAlignment="Left" Height="36" Margin="279,58,0,0" VerticalAlignment="Top" Width="134" />
+        <ComboBox Name="rightSet" HorizontalAlignment="Left" Height="36" Margin="449,60,0,0" VerticalAlignment="Top" Width="134" SelectionChanged="RightSet_SelectionChanged"/>
+        <Button Name="EvaluateButton" Content="Button" HorizontalAlignment="Left" Height="27" Margin="624,67,0,0" VerticalAlignment="Top" Width="119" Click="EvaluateButton_Click"/>
+        <ListBox Name="LeftMembers" Margin="118,176,562,73"/>
+        <ListBox Name="rightMembers" Margin="468,176,212,73"/>
+        <ListBox Name="resultSet" Margin="646,176,34,73"/>
+
+    </Grid>
+</Window>
